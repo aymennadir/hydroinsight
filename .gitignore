@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sorties du streaming (regenerees par src/spark_streaming.py)
+data/stream_input/
+data/stream_checkpoint/
+data/stream_output/
+
+# Fichiers Spark auxiliaires
+*.crc
+
+# OS
+.DS_Store
+__MACOSX/

@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1795889602223,"sparkVersion":"4.2.0","uid":"VectorAssembler_3b5cbede378c","paramMap":{"inputCols":["pluie_totale","pluie_moyenne","pluie_max","jours_pluie","pluie_std"],"outputCol":"features_raw"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_3b5cbede378c__output"}}

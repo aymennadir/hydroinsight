@@ -1,0 +1,37 @@
+{
+  "regression": {
+    "RMSE": 2.4295,
+    "MAE": 0.4542,
+    "R2": 0.213,
+    "feature_importance": {
+      "jour": 0.137,
+      "pluie_max_7j": 0.1323,
+      "jours_pluie_7j": 0.1101,
+      "pluie_sum_7j": 0.091,
+      "pluie_veille": 0.0828,
+      "jour_semaine": 0.0825,
+      "pluie_moy_7j": 0.0675,
+      "mois": 0.0663,
+      "pluie_moy_30j": 0.0588,
+      "pluie_sum_30j": 0.0586,
+      "jour_annee": 0.0584,
+      "pluie_avant_veille": 0.0547
+    }
+  },
+  "classification": {
+    "Accuracy": 0.9385,
+    "F1": 0.9261,
+    "Precision": 0.9276,
+    "Recall": 0.9385
+  },
+  "clustering": {
+    "silhouette": 0.7366,
+    "k": 4,
+    "cluster_sizes": {
+      "1": 160,
+      "3": 26,
+      "2": 2,
+      "0": 64
+    }
+  }
+}
