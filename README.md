@@ -1,6 +1,6 @@
-# HydroInsight : pipeline Big Data sur les précipitations et les barrages
+# HydroInsight : Big Data et machine learning sur les précipitations et les barrages
 
-Pipeline Apache Spark qui analyse 25 ans de pluie journalière au barrage Youssef Ben Tachfine (2000-2024) et la situation des barrages du bassin du Tensift, puis présente les résultats dans une application Streamlit d'aide à la décision.
+Pipeline Apache Spark qui analyse 25 ans de pluie journalière au barrage Youssef Ben Tachfine (2000-2024) et la situation des barrages du bassin du Tensift, entraîne des modèles de **machine learning** avec Spark MLlib (prédiction de la pluie, détection des jours pluvieux, profils pluviométriques), puis présente les résultats dans une application Streamlit d'aide à la décision.
 
 Projet en binôme du module *Processus décisionnel Big Data* (EMSI, 5IIR IA & Data) : [Mohamed Lemine](https://github.com/MohamedLemine1x) et [Aymen Nadir](https://github.com/aymennadir).
 
@@ -24,7 +24,7 @@ Les fichiers XLSX d'origine sont dans `data/raw/`, les CSV consolidés dans `dat
 
 Une version Databricks du pipeline est dans `notebooks/databricks_pipeline.py`, et une version notebook dans `notebooks/pipeline_complet.ipynb`.
 
-## Résultats
+## Résultats du machine learning
 
 | Modèle | Résultat |
 |---|---|
